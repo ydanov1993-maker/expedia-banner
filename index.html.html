@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expedia Affiliate Banner 300x250</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff; /* רקע לבן */
+    }
+
+    .banner-container {
+      width: 100%;
+      max-width: 300px; /* רוחב קבוע */
+      height: auto;
+      aspect-ratio: 300 / 250; /* יחס רוחב-גובה מדויק */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .banner-container > div {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner-container">
+    <div class="eg-affiliate-banners"
+         data-program="us-expedia"
+         data-network="pz"
+         data-layout="medium-rectangle"
+         data-image="sailing"
+         data-message="explore-world-travel"
+         data-camref="1110loH3p"
+         data-pubref=""
+         data-link="home"></div>
+  </div>
+
+  <script class="eg-affiliate-banners-script" 
+          src="https://creator.expediagroup.com/products/banners/assets/eg-affiliate-banners.js">
+  </script>
+</body>
+</html>
